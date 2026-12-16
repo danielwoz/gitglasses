@@ -20,7 +20,7 @@
     "test": "vitest run"
   },
   "devDependencies": {
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3",
     "vitest": "^2.1.0"
   },
